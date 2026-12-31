@@ -1,0 +1,21 @@
+{
+  "model": "ConvNeXtTiny_opt",
+  "aile": "Transfer öğrenme",
+  "batch": 64,
+  "optimizer": "AdamW",
+  "durdurma": "val macro F1",
+  "donanim": "NVIDIA L4",
+  "sure_sn": 267.8,
+  "en_iyi_epoch": 10,
+  "toplam_epoch": 13,
+  "ince_ayar_baslangici": 4,
+  "hp": {
+    "lr": 0.0022600364632324177,
+    "wd": 2.122763758554061e-05,
+    "dropout": 0.3676448489069488,
+    "ls": 0.09667465563420403,
+    "lr2": 0.00027945138972037143,
+    "ince_oran": 0.5
+  },
+  "tohum": 2026
+}

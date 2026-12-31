@@ -1,0 +1,23 @@
+{
+  "model": "Abl_boyasiz",
+  "aile": "Özgün (ablasyon)",
+  "batch": 64,
+  "optimizer": "AdamW",
+  "durdurma": "val macro F1",
+  "donanim": "NVIDIA L4",
+  "sure_sn": 212.0,
+  "en_iyi_epoch": 3,
+  "toplam_epoch": 8,
+  "ince_ayar_baslangici": null,
+  "hp": {
+    "lr": 0.000790263317961041,
+    "wd": 0.0019631315290769224,
+    "dropout": 0.39612008905036594,
+    "ls": 0.07519721712088234,
+    "lr2": 0.0001,
+    "ince_oran": 0.3,
+    "genislik": 0.75,
+    "odak_oran": 0.04
+  },
+  "tohum": 42
+}

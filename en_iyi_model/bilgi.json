@@ -1,0 +1,21 @@
+{
+  "siniflar": [
+    "Uninfected",
+    "Parasitized"
+  ],
+  "giris_boyutu": 128,
+  "on_isleme": "RGB; siyah kenarla kareye tamamla; 128x128 bilinear; 0-255 (model içi ön işleme)",
+  "uyeler": [
+    "SitmaNet_opt.keras",
+    "EfficientNetB0_opt.keras"
+  ],
+  "birlestirme": {
+    "yontem": "agirlikli",
+    "agirliklar": [
+      0.1,
+      0.9
+    ]
+  },
+  "esik": 0.44,
+  "sicaklik": 0.7243083033850635
+}

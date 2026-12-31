@@ -1,0 +1,28 @@
+{
+  "model": "MobileNetV3Large",
+  "aile": "Transfer öğrenme",
+  "tohum": 42,
+  "giris": 128,
+  "batch": 64,
+  "ayar": {
+    "evre1": {
+      "epoch": 5,
+      "sabir": 2,
+      "lr": 0.001
+    },
+    "evre2": {
+      "epoch": 10,
+      "sabir": 3,
+      "lr": 0.0001
+    },
+    "ince_ayar_orani": 0.3
+  },
+  "kayip": "categorical crossentropy, label smoothing 0.05",
+  "optimizer": "AdamW (evre1 lr=1e-3, evre2 lr=1e-4)",
+  "weight_decay": 0.0001,
+  "durdurma": "val macro F1, en iyi ağırlık geri yüklenir",
+  "toplam_epoch": 14,
+  "en_iyi_epoch": 11,
+  "sure_sn": 127.2,
+  "donanim": "NVIDIA L4"
+}

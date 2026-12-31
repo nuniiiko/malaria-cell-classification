@@ -1,0 +1,7 @@
+model,yontem,rastgele_model_benzerligi,hucre_ici_pay
+SitmaNet_opt,Grad-CAM,0.12997681764969396,0.5688991992307516
+SitmaNet_opt,IG,0.7220637426156289,0.9870467508832613
+SitmaNet_opt,Grad-CAM ile IG uyumu,0.0011887480071387374,
+EfficientNetB0_opt,Grad-CAM,0.0,0.5429279853900274
+EfficientNetB0_opt,IG,0.0,0.8713117068012556
+EfficientNetB0_opt,Grad-CAM ile IG uyumu,-0.0680413478233433,

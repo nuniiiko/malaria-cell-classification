@@ -1,0 +1,21 @@
+{
+  "model": "MobileNetV3Large_opt",
+  "aile": "Transfer öğrenme",
+  "batch": 64,
+  "optimizer": "AdamW",
+  "durdurma": "val macro F1",
+  "donanim": "NVIDIA L4",
+  "sure_sn": 127.2,
+  "en_iyi_epoch": 12,
+  "toplam_epoch": 15,
+  "ince_ayar_baslangici": 5,
+  "hp": {
+    "lr": 0.0002929808009017806,
+    "wd": 3.847179409922096e-05,
+    "dropout": 0.29155227940055317,
+    "ls": 0.09771653450327418,
+    "lr2": 0.0001009801898189795,
+    "ince_oran": 0.5
+  },
+  "tohum": 2026
+}

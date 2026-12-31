@@ -1,0 +1,4 @@
+split,Parasitized,Uninfected,toplam,oran_%,Parasitized_%,hasta_sayisi
+train,9873,9806,19679,71.4,50.2,143
+val,1972,2063,4035,14.6,48.9,29
+test,1934,1910,3844,13.9,50.3,28

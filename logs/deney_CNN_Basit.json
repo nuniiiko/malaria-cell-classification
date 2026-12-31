@@ -1,0 +1,20 @@
+{
+  "model": "CNN_Basit",
+  "aile": "Sıfırdan CNN",
+  "tohum": 42,
+  "giris": 128,
+  "batch": 64,
+  "ayar": {
+    "epoch": 20,
+    "sabir": 5,
+    "lr": 0.001
+  },
+  "kayip": "categorical crossentropy, label smoothing 0.05",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "durdurma": "val macro F1, en iyi ağırlık geri yüklenir",
+  "toplam_epoch": 8,
+  "en_iyi_epoch": 3,
+  "sure_sn": 199.6,
+  "donanim": "NVIDIA L4"
+}

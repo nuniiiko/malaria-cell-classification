@@ -1,0 +1,21 @@
+{
+  "model": "SitmaNet_v1",
+  "aile": "Özgün",
+  "batch": 64,
+  "optimizer": "AdamW",
+  "durdurma": "val macro F1",
+  "donanim": "NVIDIA L4",
+  "sure_sn": 195.9,
+  "en_iyi_epoch": 5,
+  "toplam_epoch": 10,
+  "ince_ayar_baslangici": null,
+  "hp": {
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": null,
+    "ls": 0.05,
+    "lr2": 0.0001,
+    "ince_oran": 0.3
+  },
+  "tohum": 42
+}
